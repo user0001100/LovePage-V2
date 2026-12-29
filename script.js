@@ -89,7 +89,6 @@ const birthdayJokes = [
   "Cake kaatne se pehle ek important sawaal: mera piece kidhar hai? 🎂🤣",
   "Aaj ke din saare rules cancel... bas smile karna compulsory hai! 💗",
   "SayHi ne socha hoga ek hello karwa dete hain... inko toh inside joke mil gaya! 😂",
-  "VASTAGANU HUIIYA CHACHA! Birthday edition mein bhi ye dialogue nahi rukega! 🤣",
   "Birthday wish simple hai: khush raho, haste raho, aur cake share karna mat bhoolna! 🍰"
 ];
 
