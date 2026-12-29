@@ -31,10 +31,10 @@ body::before {
     position: fixed;
     inset: 0;
     z-index: -3;
-    background-image: radial-gradient(ellipse at 72% 20%, #713050 0%, transparent 48%), radial-gradient(ellipse at 14% 80%, #4a204f 0%, transparent 50%), linear-gradient(145deg, #2b102a 0%, #170c23 100%);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+   background-image: url("./her-photo.webp");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
     transform: scale(1.025);
 }
 
