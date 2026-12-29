@@ -25,17 +25,18 @@ body {
     isolation: isolate;
 }
 
-/* Soft cinematic background; no personal photo on the public version. */
+/* Photo background */
 body::before {
     content: "";
     position: fixed;
     inset: 0;
     z-index: -3;
-   background-image: url("./Screenshot 2026-12-29 163236.png");
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
-    transform: scale(1.025);
+    background-image: url("./Screenshot%202026-12-29%20163236.png");
+    background-color: #210d20;
+    background-size: cover;
+    background-position: center 35%;
+    background-repeat: no-repeat;
+    pointer-events: none;
 }
 
 /* Dark cinematic overlay */
